@@ -43,16 +43,16 @@
 }
 .xfdc-actioned-discussion { opacity: 0.5; }
 
-html.skin-theme-clientpref-night .xfdc-old .xfdc-action { background-color: #003900; }
-html.skin-theme-clientpref-night .xfdc-notOld .xfdc-action { background-color: #390000; }
-html.skin-theme-clientpref-night .xfdc-unknownAge .xfdc-action { background-color: #393900; }
-html.skin-theme-clientpref-night .xfdc-notOld.xfdc-relisted .xfdc-action { background-color: #392300; }
+html.skin-theme-clientpref-night .xfdc-old .xfdc-action { background-color: #004d00; }
+html.skin-theme-clientpref-night .xfdc-notOld .xfdc-action { background-color: #4d0000; }
+html.skin-theme-clientpref-night .xfdc-unknownAge .xfdc-action { background-color: #4d4d00; }
+html.skin-theme-clientpref-night .xfdc-notOld.xfdc-relisted .xfdc-action { background-color: #4d2f00; }
 
 @media (prefers-color-scheme: dark) {
-	html.skin-theme-clientpref-os .xfdc-old .xfdc-action { background-color: #003900; }
-	html.skin-theme-clientpref-os .xfdc-notOld .xfdc-action { background-color: #390000; }
-	html.skin-theme-clientpref-os .xfdc-unknownAge .xfdc-action { background-color: #393900; }
-	html.skin-theme-clientpref-os .xfdc-notOld.xfdc-relisted .xfdc-action { background-color: #392300; }
+	html.skin-theme-clientpref-os .xfdc-old .xfdc-action { background-color: #004d00; }
+	html.skin-theme-clientpref-os .xfdc-notOld .xfdc-action { background-color: #4d0000; }
+	html.skin-theme-clientpref-os .xfdc-unknownAge .xfdc-action { background-color: #4d4d00; }
+	html.skin-theme-clientpref-os .xfdc-notOld.xfdc-relisted .xfdc-action { background-color: #4d2f00; }
 }
 
 @media print {
